@@ -1,0 +1,14 @@
+[
+    {
+        "title": "Coding",
+        "completed": true
+    },
+    {
+        "title": "Research",
+        "completed": false
+    },
+    {
+        "title": "Organising files",
+        "completed": false
+    }
+]
