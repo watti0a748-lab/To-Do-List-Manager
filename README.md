@@ -2,12 +2,13 @@
 A simple command-line task management application built with python
 
 ### Features
--Add new tasks
--View all tasks
--Mark tasks as completed
--Delete tasks
--Automatically save tasks using JSON
--Load previously saved tasks
+1. Add tasks
+2. View all tasks
+3. Mark tasks as completed
+4. Delete tasks
+5. Automatically save tasks using JSON
+6. Load previously saved tasks
+   
 
 ## Technologies
 -Python
